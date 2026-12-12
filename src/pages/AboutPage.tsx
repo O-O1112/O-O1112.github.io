@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'motion/react';
-import { ArrowUpRight, Github } from 'lucide-react';
+import { ArrowUpRight, Github, MessageSquare } from 'lucide-react';
 import { usePortal } from '../context/PortalContext';
 import { ECOSYSTEM_PROJECTS, getRepoStats } from '../data/ecosystem';
 import { DraftingRule, SoftGeoCard } from '../components/drafting/DraftingChrome';
@@ -40,15 +40,24 @@ export const AboutPage: React.FC = () => {
             </h1>
             <p className="text-sm font-medium text-[var(--paper-muted)]">{t.about.subtitle}</p>
             <p className="text-sm leading-relaxed text-[var(--paper-muted)]">{t.about.bioBody}</p>
-            <div className="pt-2">
+            <div className="flex flex-wrap items-center gap-2.5 pt-2">
               <a
                 href="https://github.com/O-O1112"
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-full bg-[var(--paper-inverse-bg)] px-4 py-2 text-xs font-semibold text-[var(--paper-inverse-ink)]"
+                className="inline-flex items-center gap-2 rounded-full bg-[var(--paper-inverse-bg)] px-4 py-2 text-xs font-semibold text-[var(--paper-inverse-ink)] transition-opacity hover:opacity-90"
               >
                 <Github className="h-4 w-4" />
                 <span>github.com/O-O1112</span>
+              </a>
+              <a
+                href="https://discord.gg/MmCZBAP9d8"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 rounded-full border border-[var(--paper-line-strong)] bg-[var(--paper-surface)] px-4 py-2 text-xs font-semibold text-[var(--paper-ink)] transition-colors hover:border-[var(--paper-ink)]"
+              >
+                <MessageSquare className="h-4 w-4" />
+                <span>{t.footer.joinCommunity}</span>
               </a>
             </div>
           </div>

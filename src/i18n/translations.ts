@@ -81,6 +81,7 @@ export interface Translations {
     builtWith: string;
     syncNote: string;
     backToTop: string;
+    joinCommunity: string;
   };
 }
 
@@ -189,6 +190,7 @@ export const TRANSLATIONS: Record<Locale, Translations> = {
       builtWith: '以 Monochrome Drafting × soft-geo 彈性動效構築 · 部署於 GitHub Pages',
       syncNote: '倉庫指標由 GitHub Actions 自動同步更新',
       backToTop: '回到原點 (0, 0)',
+      joinCommunity: '加入 OpenBase 社群',
     },
   },
   en: {
@@ -295,6 +297,7 @@ export const TRANSLATIONS: Record<Locale, Translations> = {
       builtWith: 'Crafted with Monochrome Drafting × soft-geo kinetics · Hosted on GitHub Pages',
       syncNote: 'Repository telemetry synced automatically via GitHub Actions',
       backToTop: 'Return to Origin (0, 0)',
+      joinCommunity: 'Join OpenBase Discord',
     },
   },
 };

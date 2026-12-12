@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'motion/react';
-import { ArrowUp } from 'lucide-react';
+import { ArrowUp, MessageSquare } from 'lucide-react';
 import { usePortal } from '../../context/PortalContext';
 import { LAST_SYNCED_AT } from '../../data/ecosystem';
 
@@ -20,16 +20,30 @@ export const Footer: React.FC = () => {
           </p>
         </div>
 
-        <motion.button
-          type="button"
-          whileHover={{ y: -2 }}
-          whileTap={{ scale: 0.94 }}
-          onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-          className="inline-flex items-center gap-2 rounded-full border border-[var(--paper-line-strong)] bg-[var(--paper-surface)] px-4 py-2 font-mono-tech text-xs text-[var(--paper-ink)] hover:border-[var(--paper-ink)]"
-        >
-          <ArrowUp className="h-3.5 w-3.5" />
-          <span>{t.footer.backToTop}</span>
-        </motion.button>
+        <div className="flex flex-wrap items-center gap-2.5">
+          <motion.a
+            href="https://discord.gg/MmCZBAP9d8"
+            target="_blank"
+            rel="noreferrer"
+            whileHover={{ y: -2 }}
+            whileTap={{ scale: 0.94 }}
+            className="inline-flex items-center gap-2 rounded-full border border-[var(--paper-inverse-bg)] bg-[var(--paper-inverse-bg)] px-4 py-2 font-mono-tech text-xs font-medium text-[var(--paper-inverse-ink)] transition-opacity hover:opacity-90"
+          >
+            <MessageSquare className="h-3.5 w-3.5" />
+            <span>{t.footer.joinCommunity}</span>
+          </motion.a>
+
+          <motion.button
+            type="button"
+            whileHover={{ y: -2 }}
+            whileTap={{ scale: 0.94 }}
+            onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+            className="inline-flex items-center gap-2 rounded-full border border-[var(--paper-line-strong)] bg-[var(--paper-surface)] px-4 py-2 font-mono-tech text-xs text-[var(--paper-ink)] hover:border-[var(--paper-ink)]"
+          >
+            <ArrowUp className="h-3.5 w-3.5" />
+            <span>{t.footer.backToTop}</span>
+          </motion.button>
+        </div>
       </div>
     </footer>
   );
