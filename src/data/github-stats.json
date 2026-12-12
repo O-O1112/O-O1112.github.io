@@ -1,0 +1,22 @@
+{
+  "syncedAt": "2026-12-12T15:52:00Z",
+  "repos": {
+    "soft-geo": { "stars": 0, "updatedAt": "2026-12-10", "release": "v1.5.0" },
+    "Block_lang": { "stars": 10, "updatedAt": "2026-09-20", "release": "v2.1" },
+    "kumo": { "stars": 0, "updatedAt": "2026-12-06", "release": "v001" },
+    "AgentBento": { "stars": 0, "updatedAt": "2026-12-10", "release": "v1.01" },
+    "cloudtime": { "stars": 0, "updatedAt": "2026-12-05", "release": "local-first" },
+    "cloudcontrol": { "stars": 1, "updatedAt": "2026-12-04", "release": "v1.0" },
+    "folio-quiz-platform": { "stars": 0, "updatedAt": "2026-11-14", "release": "v1.0" },
+    "tool-notebook": { "stars": 0, "updatedAt": "2026-11-14", "release": "Pages+D1" },
+    "class-little-notebook": { "stars": 0, "updatedAt": "2026-09-07", "release": "Prototype" },
+    "band-notes": { "stars": 0, "updatedAt": "2026-11-29", "release": "QuickApp" },
+    "band-browser": { "stars": 1, "updatedAt": "2026-11-28", "release": "V2 WASI" },
+    "mist-flat-icons": { "stars": 0, "updatedAt": "2026-11-29", "release": "36 Icons" },
+    "astrobox-resource-com-band-cosmicmerge": { "stars": 0, "updatedAt": "2026-11-29", "release": "v2.0" },
+    "astrobox-resource-io-github-o_o1112-bandcalc": { "stars": 0, "updatedAt": "2026-12-04", "release": "QuickApp" },
+    "astrobox-resource-io-github-o_o1112-trampoline": { "stars": 0, "updatedAt": "2026-11-29", "release": "QuickApp" },
+    "astrobox-resource-io-github-o_o1112-tantanbubble": { "stars": 0, "updatedAt": "2026-11-29", "release": "QuickApp" },
+    "astrobox-resource-io-github-o_o1112-bandlevel": { "stars": 0, "updatedAt": "2026-11-29", "release": "QuickApp" }
+  }
+}

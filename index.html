@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>O-O1112 — Drafting Studio &amp; Ecosystem Portal</title>
+    <meta
+      name="description"
+      content="O-O1112 official portal and ecosystem docs hub — soft-geo design system, Block_lang, kumo VM, AgentBento, local-first utilities, and wearable apps."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var savedTheme = localStorage.getItem('oo-drafting-theme');
+          var theme = savedTheme === 'blueprint' ? 'blueprint' : 'paper';
+          document.documentElement.setAttribute('data-drafting-theme', theme);
+        } catch (e) {
+          document.documentElement.setAttribute('data-drafting-theme', 'paper');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
